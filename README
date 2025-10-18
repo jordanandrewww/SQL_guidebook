@@ -1,0 +1,17 @@
+# SQL Queries Cheatsheet/Practice
+
+The purpose of this assignment is to practice using various SQL queries, ranging
+from simple SELECT statements to those involving aggregate functions, CTEs, and
+window functions.
+
+Disclaimer: All of my queries are contained within the file titled "cheat.sql,"
+and titles/descriptions of the queries are written above each individual query.
+The queries are also numbered there, and these numberings corresponding to 
+the output screenshots below.
+
+# Query Outputs:
+
+This is a link to a google doc that contains screenshots of the output of each
+query: https://docs.google.com/document/d/17hV39VMc5cp6sEvNP18WiqjxhqX14ugkZTp4cVHud3g/edit?usp=sharing
+
+
